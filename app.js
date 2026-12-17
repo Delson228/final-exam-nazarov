@@ -2,8 +2,8 @@
 
 // Paste your Supabase Project URL and the PUBLISHABLE (anon) key here.
 // Never put the service_role / secret key in this file.
-const SUPABASE_URL = "";
-const SUPABASE_KEY = "";
+const SUPABASE_URL = "https://foqgfqqbxztglodsbcys.supabase.co";
+const SUPABASE_KEY = "sb_publishable_l9G7MgM8p5dluMXoRZMlyw_hHmsJFWz";
 
 const DISTRICTS = ["Leninsky", "Oktyabrsky", "Pervomaisky", "Sverdlovsky"];
 
